@@ -1,38 +1,74 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  padding:0;
+  font-family: "Poppins", sans-serif;
+  height:100vh;
+
+  background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+  display:flex;
+  justify-content:center;
+  align-items:center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+  text-align:center;
+  padding:40px;
+  border-radius:20px;
+
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  color:white;
+
+  width:350px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1{
+  margin-bottom:20px;
+  font-weight:600;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+input{
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  width:70%;
+  outline:none;
+  font-size:14px;
 }
 
-.App-link {
-  color: #61dafb;
+button{
+  padding:10px 15px;
+  margin-left:10px;
+
+  border:none;
+  border-radius:8px;
+
+  background:#ffffff;
+  color:#333;
+
+  cursor:pointer;
+  font-weight:600;
+
+  transition:0.3s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover{
+  background:#ffd369;
+  transform:scale(1.05);
+}
+
+.card{
+  margin-top:20px;
+  padding:15px;
+  border-radius:10px;
+
+  background: rgba(255,255,255,0.2);
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+p{
+  font-size:18px;
+  margin:5px 0;
 }
